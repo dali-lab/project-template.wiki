@@ -2,4 +2,4 @@ Welcome to the project-template wiki! This where you can put a short project des
 
 Make a separate pages for design information, any anything else that needs documentation. Below is a great example of a project's wiki:
 
-![](http://imgur.com/G8pbgEc)
+![Example](http://imgur.com/G8pbgEc)
