@@ -11,3 +11,5 @@ Anything else!
 Make separate pages for design information and any anything else that needs documentation. Below is a great example of a project's wiki:
 
 ![Example](http://i.imgur.com/G8pbgEc.png)
+![](http://i.imgur.com/12eD6DD.png)
+![](http://i.imgur.com/wY0aTrj.png)
