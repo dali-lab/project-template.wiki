@@ -1,4 +1,4 @@
-``Welcome to the project-template wiki! This where you can put a short project description, some sample screenshots or mockups, and link to your project proposal, feature spec, designs, style guide, handoff doc, and anything else important. 
+Welcome to the project-template wiki! This where you can put a short project description, some sample screenshots or mockups, and link to your project proposal, feature spec, designs, style guide, handoff doc, and anything else important. 
 
 Important Reference Documents:   
 [Project Proposal](https://docs.google.com/document/d/1eUOWSDpmRE9037nOym1h5oGvgmbrT-mZnaj9arZcxyQ/edit)   
